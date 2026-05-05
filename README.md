@@ -42,6 +42,20 @@ par la commande: adb shell mkdir -p /sdcard/Snake avec le payload suivant: !!com
 
 <img width="945" height="53" alt="image" src="https://github.com/user-attachments/assets/ca7c422e-7446-4de1-a057-58f746ce652e" />
 
+# 8. Démarre MainActivity en passant l’extra Intent requis :
+
+<img width="1067" height="76" alt="image" src="https://github.com/user-attachments/assets/75dd45bc-53e4-440c-a7dd-9b66eda901fb" />
+
+<img width="501" height="939" alt="image" src="https://github.com/user-attachments/assets/296b4574-eb8d-4617-a77b-df10f462c844" />
+
+# 9.  Récupération du flag via logcat:
+
+<img width="1081" height="578" alt="image" src="https://github.com/user-attachments/assets/f9e460bb-8a95-42bd-93b4-3569aa4ab8b1" />
+
+
+Flag > PWNSEC{W3'r3_N0t_T00l5_0f_The_g0v3rnm3n7_0R_4ny0n3_3ls3}
+
+
 
 
 
